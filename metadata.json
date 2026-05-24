@@ -1,0 +1,6 @@
+{
+  "name": "SmartInvoice AI",
+  "description": "AI-powered invoice processing dashboard — extract text, tables, logos, signatures, and stamps while preserving layout coordinates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
